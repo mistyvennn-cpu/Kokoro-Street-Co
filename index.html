@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+font-size: 18px;
+}
+.products {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+padding: 30px;
+}
+.product-card {
+background-color: white;
+border-radius: 15px;
+padding: 20px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+text-align: center;
+}
+.product-card img {
+width: 100%;
+border-radius: 10px;
+}
+.product-card h3 {
+margin: 10px 0;
+color: #ff6fa8;
+}
+.product-card button {
+background-color: #ff6fa8;
+color: white;
+border: none;
+padding: 10px 15px;
+border-radius: 10px;
+cursor: pointer;
+margin-top: 10px;
+}
+footer {
+text-align: center;
+padding: 20px;
+background-color: #ffd4e8;
+margin-top: 40px;
+}
+</style>
+</head>
+<body>
+<header>Kawaii Stitch Co.</header>
+<nav>
+<a href="#shop">Shop</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+
+<section class="hero">
+<h1>Handmade Kawaii Plushies & Streetwear</h1>
+<p>Custom crochet animals • cute hoodies • cozy sets • inspired by soft-girl street fashion</p>
+</section>
+
+
+<section id="shop" class="products">
+<div class="product-card">
+<img src="https://via.placeholder.com/250" alt="Plushie" />
+<h3>Mini Crochet Plushie</h3>
+<p>$15.00</p>
+<button>Add to Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="https://via.placeholder.com/250" alt="Hoodie" />
+<h3>Kawaii Hoodie</h3>
+<p>$65.00</p>
+<button>Add to Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="https://via.placeholder.com/250" alt="Sweat Set" />
+<h3>2-Piece Cozy Set</h3>
+<p>$90.00</p>
+<button>Add to Cart</button>
+</div>
+</section>
+
+
+<footer>
+© 2025 Kawaii Stitch Co. All Rights Reserved.
+</footer>
+</body>
+</html>
